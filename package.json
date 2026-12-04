@@ -1,0 +1,10 @@
+{
+  "name": "ig-grid-widget",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Instagram grid preview widget for a Notion content database",
+  "engines": {
+    "node": ">=18"
+  }
+}

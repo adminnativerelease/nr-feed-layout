@@ -1,0 +1,12 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+# Fields Netlify asks for when someone uses the "Deploy to Netlify" button.
+# Values typed there are saved as the site's keys (Manage > Keys and secrets).
+[template.environment]
+  NOTION_TOKEN = "Notion integration secret (starts with ntn_)"
+  ACCESS_KEY = "A password for your widget link, letters and numbers only"
+  NOTION_DATABASE = "One account only: link to your Notion content database"
+  IG_HANDLE = "One account only: Instagram handle, no @"
+  IG_NAME = "One account only: name shown on the profile"
